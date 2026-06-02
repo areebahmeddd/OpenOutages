@@ -1,0 +1,36 @@
+# virtual environments
+.venv/
+.env/
+venv/
+env/
+
+# python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# environment variables
+.env
+.env.example
+
+# dev-only files
+test_api.py
+seed.py
+.pre-commit-config.yaml
+.ruff_cache/
+.uv_cache/
+
+# version control
+.git/
+.gitignore
+
+# editors & OS
+.vscode/
+.idea/
+*.DS_Store
+Thumbs.db
+
+# logs
+*.log
+*.md

@@ -1,0 +1,39 @@
+[project]
+name = "openoutages"
+version = "1.0.0"
+description = "Crowdsourced power outage reporting and monitoring API for India"
+requires-python = ">=3.11"
+dependencies = [
+    "apscheduler==3.11.2",
+    "asyncpg==0.31.0",
+    "beautifulsoup4==4.14.3",
+    "fastapi==0.136.3",
+    "httpx==0.28.1",
+    "orjson==3.11.9",
+    "pdfplumber==0.11.9",
+    "pydantic==2.13.4",
+    "pydantic-settings==2.14.1",
+    "python-dotenv==1.2.2",
+    "redis==8.0.0",
+    "sqlalchemy[asyncio]==2.0.50",
+    "uvicorn[standard]==0.48.0",
+]
+
+[dependency-groups]
+dev = [
+    "identify==2.6.3",
+    "pre-commit==4.6.0",
+    "ruff==0.15.15",
+]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP"]
+ignore = ["E501"]
+
+[tool.uv]
+package = false
+link-mode = "copy"

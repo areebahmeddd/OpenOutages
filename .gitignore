@@ -1,0 +1,38 @@
+# virtual environment
+.venv/
+.env/
+venv/
+env/
+
+# python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# secrets
+backend/.env
+!backend/.env.example
+
+# test & coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# editors & OS
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# logs & caches
+*.log
+.ruff_cache/
+.uv_cache/
+
+# docker
+docker-compose.override.yml
